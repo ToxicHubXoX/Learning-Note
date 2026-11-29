@@ -5,11 +5,30 @@
 
 # Structure of System.CommandLine
 
-The System.CommandLine (following emit to CMDL)
+The System.CommandLine (following omit to Sys.CMDL) is a lib for eazier to build [POSIX](https://en.wikipedia.org/wiki/POSIX) command line application on windows(or other platform).
 
-## Root Commands
+## Command Syntax
+
+A input of command will be parsed to Tokens split by every space, and the Tokens will parse again to Commands, Arguments and Options.  
+And if have a entire string enclosed in `"`, that will be process as a Token.
+
+~~This is a Consturct Area, Will be pasted a image.~~
 
 ## Commands
+
+### Root Commands
+
+Every command-line application necessarily have root command, that mean the application itself. And it also mean the root of every Commands, Arguments, and Options, every things rely on.
+
+The root command also is a kind of Command, but it haven't name that other commands have.
+
+~~This is a Consturct Area, Will be pasted a image.~~
+
+~~This is a Consturct Area, Will be pasted a image.~~
+
+### Sub Commands
+
+
 
 ## Arguments
 

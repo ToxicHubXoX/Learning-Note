@@ -19,7 +19,7 @@ Headings have two ways to define the style level, one is using the '#'/number si
    If using the '#' to set the Heading style, should add the "#"s in the front of your heading content, like:
 
    > ## HeadingContent
-
+   >
    > `## HeadingContent`
 
    And the relaship of this specified, like:
