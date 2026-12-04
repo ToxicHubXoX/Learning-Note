@@ -111,9 +111,39 @@ Links are creatable on a paragragh text, they have many type of style to display
 
 1. Title link
 
+    The Basic link have three pats, Text, Link and Title.  
+    Text will be displayed at the Paragragh or Heading, it must enclosed in the brackets `[]`.  
+    Link and Title will be hiddened in Pragragh and Heading, they must  eclosed in parethess `()` and using space ` ` to separate Link and Title.  
+    Link is a place this link will access to.  
+    Title must following with Link and eclosed in quotation marks `""`, it will display in user hover on link.
+
+    > `[Text](Link "Optionaly Title")`
+    >
+    >|Basic|Optionaly|
+    >|:---:|:---:|
+    >|`[No Title](https://www.markdownguide.org)`|`[With Title(hover on)](https://www.markdownguide.org "Optionaly Title")`|
+    >|[No Title](https://www.markdownguide.org)|[With Title(hover on)](https://www.markdownguide.org "Optionaly Title")|
+
 2. URLs and Email
 
+    The URLs and Email is twwo shape of Link, they can single display in paragragh without Text and Title. When this time they need to enclosed in angle brackets.
+
+    >||URL|Email|
+    >|--|:--:|:--:|
+    >|Code|`<https://www.markdownguide.org>`|`<fake@example.mail>`|
+    >|HTML|`<a href="https://www.markdownguide.org"> https://www.markdownguide.org</a>`|`<a href="mailto:fake@example.com"> fake@example.com</a>`|
+    >|Display|<https://www.markdownguide.org>|<fake@example.mail>|
+
 3. Formating
+
+    The Links can be formating by any formating syntax as Title and Paragragh.
+
+    >|Format|Code|Display|
+    >|:--:|:--:|:--:|
+    >|Italic|`[*Example* Link](https://www.markdownguide.org)`|[*Example* Link](https://www.markdownguide.org)|
+    >|Bold|`[**Example Link**](https://www.markdownguide.org)`|[**Example Link**](https://www.markdownguide.org)|
+    >|Bold and Italic|`***[Example Link](https://www.markdownguide.org)***`|***[Example Link](https://www.markdownguide.org)***|
+    >|etc.|etc.|etc.|
 
 4. Reference-style Link
 
