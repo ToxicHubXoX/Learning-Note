@@ -111,22 +111,23 @@ Links are creatable on a paragragh text, they have many type of style to display
 
 1. Title link
 
-    The Basic link have three pats, Text, Link and Title.  
-    Text will be displayed at the Paragragh or Heading, it must enclosed in the brackets `[]`.  
-    Link and Title will be hiddened in Pragragh and Heading, they must  eclosed in parethess `()` and using space ` ` to separate Link and Title.  
-    Link is a place this link will access to.  
-    Title must following with Link and eclosed in quotation marks `""`, it will display in user hover on link.
+    The Basic link have three pats, `Text`, `Link` and `Title`.
 
-    > `[Text](Link "Optionaly Title")`
+    `Text` will be displayed at the Paragragh or Heading, it must enclosed in the brackets `[]`.  
+    `Link` and Title will be hiddened in Pragragh and Heading, they must  eclosed in parethess `()` and using space ` ` to separate `Link` and `Title`.  
+    `Link` is a place this link will access to.  
+    `Title` must following with `Link` and eclosed in quotation marks `""`, it will display in user hover on link.
+
+    > `[Text](Link "Optionally Title")`
     >
-    >|Basic|Optionaly|
+    >|Basic|Optionally|
     >|:---:|:---:|
-    >|`[No Title](https://www.markdownguide.org)`|`[With Title(hover on)](https://www.markdownguide.org "Optionaly Title")`|
-    >|[No Title](https://www.markdownguide.org)|[With Title(hover on)](https://www.markdownguide.org "Optionaly Title")|
+    >|`[No Title](https://www.markdownguide.org)`|`[With Title(hover on)](https://www.markdownguide.org "Optionally Title")`|
+    >|[No Title](https://www.markdownguide.org)|[With Title(hover on)](https://www.markdownguide.org "Optionally Title")|
 
 2. URLs and Email
 
-    The URLs and Email is twwo shape of Link, they can single display in paragragh without Text and Title. When this time they need to enclosed in angle brackets.
+    The URLs and Email is two shape of Link, they can single display in paragragh without Text and Title. When this time they need to enclosed in angle brackets.
 
     >||URL|Email|
     >|--|:--:|:--:|
@@ -146,6 +147,47 @@ Links are creatable on a paragragh text, they have many type of style to display
     >|etc.|etc.|etc.|
 
 4. Reference-style Link
+
+    If you want insert a link with more readablility on code, maybe you should try the Reference-style Link.  
+
+    ---
+
+    The Reference-style Link have two part of link, I call them `display part` and `reference part`, they are literally dispaly and reference.
+
+    Display part is a Text, like a part of normal Title link. It must enclosed in the brackets `[]` too.  
+    The display part can most have two `Text` blocks, another `Text` for display, a `Text` for reference as a tag or flag. And a `Text` can have the both function.
+
+    >|display method|code|
+    >|:--:|:--:|
+    >|split function|`[Display text][Reference Tag]`|
+    >|one block|`[Display text and Reference Tag]`|
+
+    Reference part can set in any where in this one document, and it have three parts. They are `Reference Tag`, `URL` and `Optionally Title`.  
+    `Reference tag` is as a tag, but it must followed a colon `:`, and thenext following is other parts,and they must split by space ` `.
+
+    >`[Reference Tag]: URL "Optionally Title"`
+
+    `URL` can use almost all of other style of `URL` ,but it can't using parethess to enclose `Optionally Title`.
+    `Optionally Title` can use more mark that standard Title link to enclose itself. It can use double quotes `""`, single quotes `''` and parethess `()`.
+
+    usable code styles:
+
+    >|URL|Optionally Title|
+    >|:--:|:--:|
+    >|`URL`|`"Optionally Title"`|
+    >|`(URL)`|`'Optionally Title'`|
+    >|`<URL>`|`(Optionally Title)`|
+
+    ---
+
+    The two parts can be linked by a same word string, the display parts must be same with `Reference Tag` of reference part.
+
+    Tip: The two parts, need to set in two different Pragragh.
+
+    code:  
+    >`[Display text][Reference Tag]`
+    >
+    >`[Reference Tag]: URL "Optionally Title"`
 
 5. Heading ID Links (Availability)
 
