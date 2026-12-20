@@ -8,7 +8,17 @@ A Binding's construct have three part, find source, define running pattern, and 
 
 The frist step in the construction of Bindings is to find the bindng source property.
 
-In the XAML, the Binding's source have multiple format to express.
+In the XAML, the Binding's source have multiple format to express. You can use the Parameters -- `Path`, `Source`, `ElementName`, `RelativeSource` -- to set your `Binding` property source.
+
+Every `Binding`'s source will be found in its `DataContext`. The `DataContext` is constructed by the `Control` that `Binding` in and the `DataType` of this view's `axaml`.
+
+So, the frist step of finding Binding source is construct `DataContext` from the logical Control tree node of Binding's parent Control, from parent Control's branch to root node(the Window of this logical Control tree).
+
+> ~~Image~~
+
+
+
+---
 
 > Tips:
 > If you can't directly find source property in your code, Maybe your code like this:
@@ -20,7 +30,7 @@ In the XAML, the Binding's source have multiple format to express.
 > Or:
 >
 > ```C#
-> [RelayCommand] public void CommandMethod() {...}
+> [RelayCommand] public void MethodName() {...}
 > ```
 >
 > The tag `[ObservableProperty]` meaning to make two objects to your class in the compiling. One is private field `_fieldName` that your wrote, another one is public property `FieldName` that generate by tag.
@@ -33,13 +43,14 @@ In the XAML, the Binding's source have multiple format to express.
 >
 > |Source Code|private(Generate)|public(Generate)|
 > |:--:|:--:|:--:|
-> |`methodName`|`methodNameCommand`|`MethodNameCommand`|
+> |`MethodName`|`methodNameCommand`|`MethodNameCommand`|
 >
 > You can learn more about Observable Property in [ObservableProperty tag] and [ObservableObject class].  
 > Or learn more about RelayCommand in [RelayCommand tag].
 
 ## Running Pattern
 
+## Update Property
 
 [ObservableProperty tag]: https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/generators/observableproperty
 [ObservableObject class]: https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/observableobject
