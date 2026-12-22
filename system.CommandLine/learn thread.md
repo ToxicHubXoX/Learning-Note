@@ -12,11 +12,13 @@ The System.CommandLine (following omit to Sys.CMDL) is a lib for eazier to build
 A input of command will be parsed to Tokens split by every space, and the Tokens will parse again to Commands, Arguments and Options.  
 And if have a entire string enclosed in `"`, that will be process as a Token.
 
->~~This is a Consturct Area, Will be pasted a image in future.~~
+> ![CommandLineStructure](./Image/CommandLineStructure-1.png)
 
 ## Commands
 
 Commands is the base of System.CommandLine lib, the everything of lib build on, include Sub-Commands, Arguments, Options, Parsers, etc.
+
+> ![CommandLineStructure](./Image/CommandLineStructure.png)
 
 ### Root Commands
 
