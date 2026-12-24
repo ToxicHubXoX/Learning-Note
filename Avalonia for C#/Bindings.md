@@ -10,21 +10,25 @@ The frist step in the construction of Bindings is to find the bindng source prop
 
 In the XAML, the Binding's source have multiple format to express. You can use the Parameters -- `Path`, `Source`, `ElementName`, `RelativeSource` -- to set your `Binding` property source.
 
-Every `Binding`'s have `DataContext` of itself. The `DataContext` is constructed by the `Control`, `Window`, `Binding` and the logical inherit tree of these objects.  
+Every `Binding` have `DataContext` of itself. The `DataContext` is constructed by the logical inherit tree of these objects, the `Control`, `Window` and `Binding`.  
 Any object is a node in the inherit tree and have its `DataContext`*(I call that `DataContent`)* to build the `DataContext`(this is the tree's part, I call this `DataContext Backgroud`)
 
->~~Image~~
+>![View Object And LogicalTree](./Image/ViewObjectAndLogicalTree.png)
 
-When Binding's building, Avalonia will find every `DataContext` node(The Objects) form Binding self to the root of inherit tree by default, until frist inheritable node.  
+When building a Binding, Avalonia will find every `DataContext` node(The Objects) form Binding self to the root of inherit tree by default, until frist inheritable node.  
 In default, if Avalonia meet any inheritable node from Binding to root, the Binding will use this inheritable node's `DataContext` to be Binding source.
 
->~~Image~~
+>![Context Inherit Tree](./Image/InheritTree.png)
 
 And in the axaml files, they have another confusable XAML directive, the `x:DataType`, this x:directive is a standard for checking in (pre-)compile times. It not assign DataContext, just use for compile checking.
 
-***The Main Window's `DataContext` almost assigned in the `App.axaml.cs` that auto created with project.***
+***The Main Window's `DataContext` always assigned in the `App.axaml.cs` that auto created with project.***
 
-> ~~Image~~
+>~~Image~~
+
+### Source Tyoe/Specify Source
+
+
 
 ---
 
