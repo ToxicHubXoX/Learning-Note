@@ -22,13 +22,26 @@ In default, if Avalonia meet any inheritable node from Binding to root, the Bind
 
 And in the axaml files, they have another confusable XAML directive, the `x:DataType`, this x:directive is a standard for checking in (pre-)compile times. It not assign DataContext, just use for compile checking.
 
-***The Main Window's `DataContext` always assigned in the `App.axaml.cs` that auto created with project.***
+***The Main Window's `DataContext` always assigned in the `App.axaml.cs` by default, that auto created with project.***
 
->~~Image~~
+>![Compiling Check](./Image/CompilingCheck.png)
 
-### Source Tyoe/Specify Source
+### Source Type/Specify Source
 
+In words above, this article described the running mechanism of default source.  
+And in the avalonia, the `Binding` still have other source type, they all need to specify within `Binding` code.
 
+1. ElementName Source
+
+    ~~Wait for fill~~
+
+2. Relative Source
+
+    ~~Wait for fill~~
+
+3. Onther Source Type
+
+    ~~Wait for fill~~
 
 ---
 
@@ -47,13 +60,13 @@ And in the axaml files, they have another confusable XAML directive, the `x:Data
 >
 > The tag `[ObservableProperty]` meaning to make two objects to your class in the compiling. One is private field `_fieldName` that your wrote, another one is public property `FieldName` that generate by tag.
 >
-> |private(Source Code)|public(Generate)|
+> |private(Source Code)|public(Generated)|
 > |:--:|:--:|
 > |`_fieldName`|`FieldName`|
 >
 > And the tag `[RelayCommand]` meaning to generate two method to your class in compiling. One is private method `methodNameCommand`, another one is public method `MethodNameCommand`.
 >
-> |Source Code|private(Generate)|public(Generate)|
+> |Source Code|private(Generated)|public(Generated)|
 > |:--:|:--:|:--:|
 > |`MethodName`|`methodNameCommand`|`MethodNameCommand`|
 >
@@ -62,7 +75,11 @@ And in the axaml files, they have another confusable XAML directive, the `x:Data
 
 ## Running Pattern
 
+~~Wait for fill~~
+
 ## Update Property
+
+~~Wait for fill~~
 
 [ObservableProperty tag]: https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/generators/observableproperty
 [ObservableObject class]: https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/observableobject
